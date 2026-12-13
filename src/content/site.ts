@@ -63,7 +63,7 @@ export const site = {
     description:
       "Videomaker em [SUA CIDADE]. Filmes institucionais, eventos e campanhas — do roteiro ao corte final.",
     /** Showreel de fundo em loop, sem áudio. Ideal: 10–15s, 1920×1080, H.264, até ~8 MB */
-    video: "/media/hero.mp4",
+    video: "/media/hero-video-test.mp4",
     /** Primeiro frame do showreel (aparece antes do vídeo carregar) */
     poster: "/media/hero-poster.jpg",
   },
